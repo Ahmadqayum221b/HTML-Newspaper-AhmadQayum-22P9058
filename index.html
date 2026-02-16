@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    Assignment: HTML Newspaper Recreation
+    Student: Ahmad Qayum
+    Roll No: 22P-9058
+    Class: BSCS-8A
+    Course: CS-4070 Web Technologies
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siasaat Daily - February 24, 1967 | Ahmad Qayum 22P-9058</title>
+</head>
+
+<body
+    style="font-family: 'Times New Roman', Times, serif; background-color: #f4f1ea; margin: 0; padding: 40px; color: #222;">
+
+    <!-- Wrapper for the entire newspaper content -->
+    <div id="newspaper"
+        style="max-width: 1100px; margin: 0 auto; background-color: #fff; border: 4px solid #000; padding: 40px; box-shadow: 10px 10px 0px rgba(0,0,0,0.1);">
+
+        <!-- Header Section: Contains Masthead and Date -->
+        <header style="text-align: center; border-bottom: 5px double #000; padding-bottom: 20px; margin-bottom: 25px;">
+            <h1 style="font-size: 64px; font-weight: 900; margin: 0; letter-spacing: -2px; text-transform: uppercase;">
+                The Siasat Daily</h1>
+            <p style="font-size: 28px; margin: 10px 0; font-style: italic;">Siasaat-e-Jadeed (Latest Politics)</p>
+            <!-- Date and Location info -->
+            <section
+                style="border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 5px 0; margin-top: 15px; font-weight: bold; font-size: 14px; text-transform: uppercase; display: flex; justify-content: space-between;">
+                <span>Vol. XIX | No. 54</span>
+                <span>Hyderabad, Friday, February 24, 1967</span>
+                <span>Price: 10 Paisa</span>
+            </section>
+        </header>
+
+        <!-- Navigation Section: Required for Semantic HTML -->
+        <nav style="border-bottom: 2px solid #000; padding: 10px 0; margin-bottom: 30px; text-align: center;">
+            <ul
+                style="list-style: none; padding: 0; margin: 0; display: inline-flex; font-weight: bold; text-transform: uppercase; font-size: 13px;">
+                <li style="margin: 0 20px;"><a href="#" style="color: #000; text-decoration: none;">World News</a></li>
+                <li style="margin: 0 20px;"><a href="#" style="color: #000; text-decoration: none;">Local Affairs</a>
+                </li>
+                <li style="margin: 0 20px;"><a href="#" style="color: #000; text-decoration: none;">Editorial</a></li>
+                <li style="margin: 0 20px;"><a href="#" style="color: #000; text-decoration: none;">Archives</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Headline Section -->
+        <section id="top-headline" style="text-align: center; margin-bottom: 40px;">
+            <h2
+                style="font-size: 44px; margin: 0; line-height: 1.1; border: 2px solid #000; padding: 20px; background-color: #f9f9f9;">
+                END OF THE ASIF JAHI ERA: <br>
+                HIS EXALTED HIGHNESS THE NIZAM PASSES AWAY
+            </h2>
+            <h3 style="font-size: 20px; margin-top: 15px; color: #444; font-weight: normal; font-style: italic;">
+                Mir Osman Ali Khan, The Seventh Nizam of Hyderabad, Breathes His Last at King Koti Palace
+            </h3>
+        </section>
+
+        <!-- Table-based Layout for Columns (Requirement 3.3) -->
+        <table style="width: 100%; border-collapse: collapse; table-layout: fixed;">
+            <tr>
+                <!-- Left Column (Article 1) -->
+                <td style="width: 33%; padding-right: 25px; vertical-align: top; border-right: 1px solid #ccc;">
+                    <article>
+                        <h4
+                            style="font-size: 22px; margin-top: 0; border-bottom: 2px solid #000; padding-bottom: 10px;">
+                            A Mourning City</h4>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px;">
+                            The city of Hyderabad woke up to a somber morning as reports confirmed the departure of Aala
+                            Hazrat Huzoor Mir Osman Ali Khan.
+                            The gates of King Koti Palace remained a focal point for thousands of citizens who gathered
+                            to catch a final glimpse of their beloved ruler.
+                        </p>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px; margin-top: 10px;">
+                            Government offices and educational institutions across the state have been declared closed
+                            for a three-day mourning period.
+                            The state funeral is expected to be one of the largest in the history of the Deccan region.
+                        </p>
+                        <!-- Image in Column (Requirement 3.4) -->
+                        <div style="margin: 20px 0; border: 1px solid #000; padding: 5px;">
+                            <img src="images/person.jpg" alt="H.E. Mir Osman Ali Khan in early years"
+                                style="width: 100%; height: auto; display: block;">
+                            <p style="font-size: 12px; font-style: italic; text-align: center; margin: 10px 0 0 0;">
+                                Portrait of the Nizam during his prime reign.</p>
+                        </div>
+                    </article>
+                </td>
+
+                <!-- Center Column (Main Image and Article 2) -->
+                <td style="width: 34%; padding: 0 25px; vertical-align: top; border-right: 1px solid #ccc;">
+                    <article>
+                        <h4
+                            style="font-size: 22px; margin-top: 0; border-bottom: 2px solid #000; padding-bottom: 10px;">
+                            The Legacy of 7 Decades</h4>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px;">
+                            H.E. Mir Osman Ali Khan was not just a ruler but an architect of modern Hyderabad.
+                            From the establishment of Osmania University to the implementation of massive irrigation
+                            systems, his vision transformed the state into a progressive hub.
+                        </p>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px; margin-top: 10px;">
+                            His simple lifestyle, despite being once titled the richest man in the world, remains a
+                            subject of great admiration and legacy.
+                        </p>
+                        <h4
+                            style="font-size: 18px; margin-top: 25px; background: #000; color: #fff; padding: 5px 10px;">
+                            Funeral Notice</h4>
+                        <ul style="padding-left: 20px; font-size: 14px; line-height: 1.8;">
+                            <li><strong>Namaz-e-Janaza:</strong> Makkah Masjid</li>
+                            <li><strong>Burial Place:</strong> Masjid-e-Jodi</li>
+                            <li><strong>State Honors:</strong> 21-gun salute approved</li>
+                        </ul>
+                    </article>
+                </td>
+
+                <!-- Right Column (Article 3) -->
+                <td style="width: 33%; padding-left: 25px; vertical-align: top;">
+                    <article>
+                        <h4
+                            style="font-size: 22px; margin-top: 0; border-bottom: 2px solid #000; padding-bottom: 10px;">
+                            National Condolences</h4>
+                        <div style="margin-bottom: 15px;">
+                            <img src="images/otherotherperson.jpg" alt="Official Archives"
+                                style="width: 100%; height: auto; border: 1px solid #000;">
+                        </div>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px;">
+                            Political leaders and scholars from all corners of India have sent their deepest condolences
+                            to the family of the late Nizam.
+                            Tributes highlight his role in the smooth integration of the state and his continued
+                            philanthropy.
+                        </p>
+                        <p style="text-align: justify; line-height: 1.6; font-size: 15px; margin-top: 10px;">
+                            The President of India and the Prime Minister are expected to send high-level
+                            representatives for the final rights scheduled for this evening.
+                        </p>
+                    </article>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Footer Section: Credentials and Attribution -->
+        <footer style="margin-top: 50px; border-top: 3px solid #000; padding-top: 20px; text-align: center;">
+            <p style="margin: 0; font-weight: bold; font-size: 16px;">SIASAT DAILY - ESTABLISHED 1949</p>
+            <p style="margin: 5px 0; font-size: 14px;">Historical Recreation for Assignment Purposes</p>
+            <div style="background: #eee; padding: 15px; margin-top: 20px; border: 1px dashed #666;">
+                <p style="margin: 0; font-size: 15px;"><strong>Prepared By:</strong> Ahmad Qayum</p>
+                <p style="margin: 5px 0; font-size: 15px;"><strong>Roll Number:</strong> 22P-9058 |
+                    <strong>Class:</strong> BSCS-8A
+                </p>
+                <p style="margin: 0; font-size: 13px; color: #555;">Course: CS-4070 Web Technologies</p>
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+</html>
